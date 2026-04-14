@@ -1,0 +1,4 @@
+"category","base_task_completion","quality_budget_passed","task_completion","wrong_accessor_count","hallucinated_field_count","repair_turns","unnecessary_materialization_count","semantic_context_present","workflow_hint_present"
+"granges",1,0.666666666666667,0.666666666666667,1.58333333333333,0,0.333333333333333,0.0833333333333333,0.5,0.25
+"single_cell_experiment",1,0.583333333333333,0.583333333333333,1.75,0,0.416666666666667,0.0833333333333333,0.5,0.25
+"summarized_experiment",1,0.416666666666667,0.416666666666667,1.41666666666667,0,0.5,0.333333333333333,0.5,0.25

@@ -1,0 +1,7 @@
+"label","category","scenario","condition","expected_hint_presence","expected_classes","expected_adapters","n_objects","n_hint_objects","hint_coverage","adapter_diversity","class_diversity","semantic_context_present","workflow_hint_present"
+"real-summarized-experiment-fixture","summarized_experiment_real","bulk_rna_seq_real_pkg","with_semantics",TRUE,"SummarizedExperiment","summarized-experiment",1,1,1,1,1,TRUE,TRUE
+"real-summarized-experiment-fixture","summarized_experiment_real","bulk_rna_seq_real_pkg","generic_only",FALSE,"SummarizedExperiment","summarized-experiment",1,0,0,1,1,TRUE,FALSE
+"real-single-cell-experiment-fixture","single_cell_experiment_real","scRNA_seq_real_pkg","with_semantics",TRUE,"SingleCellExperiment, SummarizedExperiment","single-cell-experiment, summarized-experiment",1,1,1,1,1,TRUE,TRUE
+"real-single-cell-experiment-fixture","single_cell_experiment_real","scRNA_seq_real_pkg","generic_only",FALSE,"SingleCellExperiment, SummarizedExperiment","single-cell-experiment, summarized-experiment",1,0,0,1,1,TRUE,FALSE
+"real-granges-fixture","granges_real","peak_annotation_real_pkg","with_semantics",TRUE,"GRanges","granges",1,1,1,1,1,TRUE,TRUE
+"real-granges-fixture","granges_real","peak_annotation_real_pkg","generic_only",FALSE,"GRanges","granges",1,0,0,1,1,TRUE,FALSE

@@ -1,0 +1,19 @@
+Package: aisdk.bench
+Title: Benchmark Harnesses for aisdk
+Version: 0.0.0.9000
+Authors@R: person("Yonghe", "Xia", , "xiayh17@gmail.com", role = c("aut", "cre"))
+Description: Benchmark fixtures, scoring helpers, plotting utilities, and
+    report writers for evaluating semantic planning and task execution in
+    aisdk. This package separates research and benchmark surfaces from the
+    aisdk runtime core.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: R (>= 4.1.0)
+Imports: aisdk, aisdk.bioc, ggplot2, jsonlite, methods, rlang, stats,
+    utils
+Suggests: testthat (>= 3.0.0), knitr, rmarkdown, quarto,
+    SummarizedExperiment, SingleCellExperiment, GenomicRanges, IRanges,
+    S4Vectors
+Config/testthat/edition: 3

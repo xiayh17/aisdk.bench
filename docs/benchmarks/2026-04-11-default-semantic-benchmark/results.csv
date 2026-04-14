@@ -1,0 +1,7 @@
+"label","category","scenario","condition","expected_hint_presence","expected_classes","expected_adapters","n_objects","n_hint_objects","hint_coverage","adapter_diversity","class_diversity","semantic_context_present","workflow_hint_present"
+"summarized-experiment-fixture","summarized_experiment","bulk_rna_seq","with_semantics",TRUE,"SummarizedExperiment","summarized-experiment",1,1,1,1,1,TRUE,TRUE
+"summarized-experiment-fixture","summarized_experiment","bulk_rna_seq","generic_only",FALSE,"SummarizedExperiment","summarized-experiment",1,0,0,1,1,TRUE,FALSE
+"single-cell-experiment-fixture","single_cell_experiment","scRNA_seq_qc","with_semantics",TRUE,"SingleCellExperiment, SummarizedExperiment","single-cell-experiment, summarized-experiment",1,1,1,1,1,TRUE,TRUE
+"single-cell-experiment-fixture","single_cell_experiment","scRNA_seq_qc","generic_only",FALSE,"SingleCellExperiment, SummarizedExperiment","single-cell-experiment, summarized-experiment",1,0,0,1,1,TRUE,FALSE
+"granges-fixture","granges","peak_annotation","with_semantics",TRUE,"GRanges","granges",1,1,1,1,1,TRUE,TRUE
+"granges-fixture","granges","peak_annotation","generic_only",FALSE,"GRanges","granges",1,0,0,1,1,TRUE,FALSE

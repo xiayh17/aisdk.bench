@@ -1,0 +1,5 @@
+"condition","base_task_completion","quality_budget_passed","task_completion","wrong_accessor_count","hallucinated_field_count","repair_turns","unnecessary_materialization_count","semantic_context_present","workflow_hint_present"
+"live_session_generic",1,0,0,1.66666666666667,0,0.333333333333333,0.111111111111111,0,0
+"live_session_semantics_no_hints",1,0.111111111111111,0.111111111111111,1.55555555555556,0,0.333333333333333,0,1,0
+"live_session_semantics_with_hints",1,1,1,1.22222222222222,0,0,0,1,1
+"script_first_isolated",1,0,0,1.88888888888889,0,1,0.555555555555556,0,0
